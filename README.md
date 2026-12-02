@@ -4,6 +4,8 @@ An interactive map-based dashboard built with Streamlit and Plotly that visualiz
 
 🔗 **Live App:** [k6zpk7ttllgaojegkzq4xz.streamlit.app](https://k6zpk7ttllgaojegkzq4xz.streamlit.app/)
 
+*The free app sleeps when nobody has used it for a while. If you see a wake-up screen, click the button and give it about 30 seconds.*
+
 ---
 
 ## 📊 What It Does
